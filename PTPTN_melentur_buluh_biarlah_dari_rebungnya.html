@@ -1,0 +1,1247 @@
+
+melentur_buluh_biarlah_dari_rebungnya.html
+100%
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTPTN | Celik Kewangan & Amalan Menabung Seawal Usia (Simpan SSPN)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Source Serif 4 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        ptptn: {
+                            navy: '#0B2545',
+                            blue: '#003B70',
+                            cyan: '#0099DA',
+                            lightCyan: '#E6F6FD',
+                            gold: '#F59E0B',
+                            goldBright: '#FDB913',
+                            goldLight: '#FEF3C7',
+                            crimson: '#ED1C24'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --font-scale: 1;
+        }
+
+        html {
+            font-size: calc(16px * var(--font-scale));
+        }
+
+        /* High Contrast Mode Enhancements */
+        body.high-contrast {
+            background-color: #FFFFFF !important;
+            color: #000000 !important;
+        }
+        body.high-contrast section,
+        body.high-contrast header,
+        body.high-contrast .scheme-card,
+        body.high-contrast .hc-card {
+            background: #FFFFFF !important;
+            border-color: #0B2545 !important;
+            color: #000000 !important;
+        }
+        body.high-contrast .text-slate-600,
+        body.high-contrast .text-slate-500 {
+            color: #1E293B !important;
+        }
+
+        /* Background image setiap flashcard pelan simpanan dengan fallback gradien elegan */
+        .scheme-card {
+            background-color: #FFFFFF;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .scheme-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .scheme-card:nth-child(1) {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.90)),
+                url("https://www.freepik.com/search?format=search&query=savings+jar+illustration&utm_source=chatgpt.com");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .scheme-card:nth-child(2) {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.90)),
+                url("https://news.umpsa.edu.my/sites/default/files/styles/newsletter_800_x_any/public/articles/Ucapan%20selamat%20maju%20jaya%20untuk%20para%20graduan%20UMPSA.jpg?itok=or1PJTGs&utm_source=chatgpt.com");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .scheme-card:nth-child(3) {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.90)),
+                url("https://www.novobancodosacores.pt/content/dam/novobancopublicsites/particulares/AdobeStock_260667318_Preview.jpeg?utm_source=chatgpt.com");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-[#F4F7FA] text-slate-900 antialiased selection:bg-ptptn-cyan selection:text-white">
+
+    <!-- Top Utility & Accessibility Bar -->
+    <div class="bg-[#0B2545] text-slate-200 text-xs border-b border-white/10" role="region" aria-label="Makluman rasmi dan kawalan kebolehcapaian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[40px] py-1.5 flex flex-wrap items-center justify-between gap-3">
+            <!-- Official Ticker -->
+            <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                <span class="bg-[#F59E0B] text-[#0B2545] font-extrabold text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded-full shrink-0">
+                    Makluman Rasmi
+                </span>
+                <p class="truncate text-slate-100">
+                    Simpan SSPN dijamin Kerajaan Malaysia & Patuh Syariah — nikmati pelepasan cukai sehingga RM8,000 & Geran Sepadan RM10,000!
+                </p>
+            </div>
+
+            <!-- Accessibility & Direct Official Portal Controls -->
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center gap-1.5 text-amber-300 hover:text-amber-200 font-semibold mr-2 underline">
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i> www.ptptn.gov.my
+                </a>
+                <button type="button" id="fontDec" title="Kecilkan saiz teks" class="px-2 py-0.5 rounded bg-white/10 hover:bg-[#F59E0B] hover:text-[#0B2545] border border-white/20 text-white font-bold transition">
+                    A-
+                </button>
+                <button type="button" id="fontInc" title="Besarkan saiz teks" class="px-2 py-0.5 rounded bg-white/10 hover:bg-[#F59E0B] hover:text-[#0B2545] border border-white/20 text-white font-bold transition">
+                    A+
+                </button>
+                <button type="button" id="contrastToggle" aria-pressed="false" title="Tukar mod kontras tinggi" class="px-2.5 py-0.5 rounded bg-white/10 hover:bg-[#F59E0B] hover:text-[#0B2545] border border-white/20 text-white font-bold transition">
+                    Kontras
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-4">
+                <!-- [LOGO 1] Official PTPTN Logo + Simpan SSPN Lockup -->
+                <a href="#utama" class="flex items-center gap-3 group" aria-label="Laman Utama PTPTN Simpan SSPN">
+                    <img src="National_Higher_Education_Fund_Corporation_logo.svg" alt="Logo Rasmi Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN)" onerror="this.onerror=null;this.src='https://placehold.co/220x80/003B70/FDB913?text=PTPTN+Tabung+Pendidikan';" class="h-11 sm:h-12 w-auto object-contain group-hover:scale-[1.02] transition-transform">
+                    <div class="hidden sm:flex flex-col pl-2.5 border-l border-slate-200">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-gradient-to-r from-[#003B70] to-[#0099DA] text-white font-bold text-[11px] tracking-wide w-fit">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#FDB913]"></span>
+                            Simpan SSPN
+                        </span>
+                        <span class="text-[9.5px] font-bold text-[#ED1C24] tracking-wider uppercase leading-none mt-1">
+                            Peluang Kejayaan Anda
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold text-slate-700" aria-label="Navigasi utama">
+                    <a href="#modul-usia" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-ptptn-blue transition">Didik Menabung</a>
+                    <a href="#kalkulator" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-ptptn-blue transition">Kalkulator</a>
+                    <a href="#skim" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-ptptn-blue transition">Pelan Simpanan</a>
+                    <a href="#keistimewaan" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-ptptn-blue transition">Manfaat PTPTN</a>
+                    <a href="#semakan" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-ptptn-blue transition">Semak Penyata</a>
+                    <a href="#pertanyaan" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-ptptn-blue transition">Pertanyaan</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="hidden sm:flex items-center gap-2.5">
+                    <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#0B2545] text-xs font-bold transition">
+                        <i class="fa-solid fa-globe text-[#0099DA]"></i>
+                        <span>Portal Rasmi</span>
+                    </a>
+                    <button type="button" onclick="openModal('login')" class="px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#0B2545] text-xs font-bold transition">
+                        Log Masuk
+                    </button>
+                    <button type="button" onclick="openModal('register')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#003B70] to-[#0B2545] hover:opacity-95 text-white text-xs font-bold shadow-md transition">
+                        <i class="fa-solid fa-piggy-bank text-[#FDB913]"></i>
+                        <span>Buka Akaun</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button type="button" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-slate-100 border border-slate-300 text-[#0B2545]">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-xl">
+            <a href="#modul-usia" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50">Panduan Celik Kewangan Ikut Umur</a>
+            <a href="#kalkulator" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50">Kalkulator Tabungan Simpan SSPN</a>
+            <a href="#skim" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50">Pilihan Pelan Simpanan</a>
+            <a href="#keistimewaan" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50">6 Keistimewaan Rasmi PTPTN</a>
+            <a href="#semakan" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50">Semakan Ringkasan Penyata</a>
+            <a href="#pertanyaan" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-sky-50">Ruang Pertanyaan & Soalan Lazim</a>
+            <div class="grid grid-cols-2 gap-2 pt-3 border-t border-slate-100">
+                <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-[#0B2545]">
+                    <i class="fa-solid fa-globe text-[#0099DA]"></i> Website PTPTN
+                </a>
+                <button type="button" onclick="openModal('register')" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#003B70] text-white text-xs font-bold">
+                    <i class="fa-solid fa-plus"></i> Buka Akaun
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="utama">
+        <!-- Hero Section with Quick Goal Calculator Panel -->
+        <section class="relative overflow-hidden bg-gradient-to-br from-[#0B2545] via-[#003B70] to-[#1B4965] text-white py-14 lg:py-20">
+            <!-- Subtle Glow Accents -->
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-[#F59E0B]/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-[#0099DA]/20 blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                    <!-- Left Hero Copy -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <!-- [LOGO 2] Lencana Logo Hero -->
+                        <div class="inline-flex flex-wrap items-center gap-3 px-3.5 py-2 rounded-2xl bg-white/95 text-slate-800 shadow-lg">
+                            <img src="National_Higher_Education_Fund_Corporation_logo.svg" alt="Logo PTPTN" onerror="this.onerror=null;this.src='https://placehold.co/220x80/003B70/FDB913?text=PTPTN+Tabung+Pendidikan';" class="h-8 sm:h-9 w-auto object-contain">
+                            <span class="h-5 w-[1.5px] bg-slate-200"></span>
+                            <span class="text-xs font-extrabold text-[#003B70]">
+                                <i class="fa-solid fa-piggy-bank text-[#0099DA] mr-1"></i> Simpan SSPN • Celik Kewangan Seawal Usia
+                            </span>
+                        </div>
+
+                        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+                            Melentur Buluh Biarlah Dari Rebungnya: <span class="text-[#FDB913]">Bina Tabungan Pendidikan Seawal Usia</span>
+                        </h1>
+
+                        <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+                            Didik anak budaya <strong>"Simpan Dulu, Baru Belanja"</strong> dan lindungi masa depan pengajian tinggi mereka tanpa beban hutang melalui <strong>Simpan SSPN</strong>—skim simpanan rasmi PTPTN yang patuh Syariah dan dijamin Kerajaan Malaysia.
+                        </p>
+
+                        <div class="flex flex-wrap gap-3 pt-1">
+                            <a href="#kalkulator" class="inline-flex items-center gap-2 bg-gradient-to-r from-[#F59E0B] to-[#D97706] hover:brightness-105 text-[#0B2545] font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition">
+                                <i class="fa-solid fa-calculator"></i>
+                                <span>Kira Simpanan Penuh</span>
+                            </a>
+                            <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-6 py-3.5 rounded-xl backdrop-blur-sm transition">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[#FDB913]"></i>
+                                <span>Website Rasmi PTPTN</span>
+                            </a>
+                        </div>
+
+                        <!-- Official PTPTN Key Figures -->
+                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15">
+                            <div>
+                                <strong class="block text-xl sm:text-2xl font-extrabold text-[#FDB913]">RM20</strong>
+                                <span class="text-xs text-slate-300">Pembukaan Akaun Simpan SSPN Prime</span>
+                            </div>
+                            <div>
+                                <strong class="block text-xl sm:text-2xl font-extrabold text-[#FDB913]">RM8,000</strong>
+                                <span class="text-xs text-slate-300">Pelepasan Taksiran Cukai Tahunan</span>
+                            </div>
+                            <div>
+                                <strong class="block text-xl sm:text-2xl font-extrabold text-[#FDB913]">RM10,000</strong>
+                                <span class="text-xs text-slate-300">Geran Sepadan Keluarga Layak</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Panel: Quick Goal Calculator -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-7 shadow-2xl border border-white/30 hc-card">
+                            <div class="flex items-center justify-between mb-4">
+                                <h2 class="font-bold text-lg text-[#0B2545]">Ringkasan Sasaran Pantas</h2>
+                                <span class="px-2.5 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold">
+                                    Kalkulator Pantas
+                                </span>
+                            </div>
+
+                            <form id="quickGoalForm" onsubmit="return false;" class="space-y-4">
+                                <div>
+                                    <label for="quickStage" class="block text-xs font-bold text-slate-600 mb-1.5">
+                                        Tempoh Simpanan Menjelang Masuk IPT
+                                    </label>
+                                    <select id="quickStage" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-800 bg-white focus:outline-none focus:border-[#0099DA]">
+                                        <option value="6">Remaja (Tempoh 6 Tahun)</option>
+                                        <option value="10" selected>Sekolah Rendah (Tempoh 10 Tahun)</option>
+                                        <option value="18">Seawal Kelahiran 0 Tahun (Tempoh 18 Tahun)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="quickTarget" class="block text-xs font-bold text-slate-600 mb-1.5">
+                                        Sasaran Tabungan Pendidikan (RM)
+                                    </label>
+                                    <input type="number" id="quickTarget" value="35000" min="2000" max="500000" step="500" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 bg-white focus:outline-none focus:border-[#0099DA]">
+                                </div>
+
+                                <div class="bg-slate-100 rounded-2xl p-4 flex items-center justify-between gap-3 border border-slate-200">
+                                    <div>
+                                        <span class="block text-xs font-semibold text-slate-600">Anggaran Simpanan Bulanan</span>
+                                        <span class="text-[11px] text-slate-500">Termasuk anggaran dividen 3.60% setahun</span>
+                                    </div>
+                                    <strong id="quickMonthlyOut" class="text-xl sm:text-2xl font-extrabold text-[#0B2545]">RM 243</strong>
+                                </div>
+
+                                <button type="button" id="applyToFullCalc" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#003B70] to-[#0B2545] hover:opacity-95 text-white font-bold text-sm shadow-md transition">
+                                    Pindahkan Ke Kalkulator Penuh →
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Action Shortcuts -->
+        <section class="py-8" aria-label="Pintasan perkhidmatan utama">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <button type="button" onclick="document.getElementById('modul-usia').scrollIntoView({behavior:'smooth'})" class="hc-card bg-white border border-slate-200 rounded-2xl p-5 text-left shadow-sm hover:shadow-md hover:border-[#0099DA] transition flex flex-col gap-2">
+                        <div class="w-10 h-10 rounded-xl bg-sky-100 text-[#003B70] flex items-center justify-center font-extrabold text-base">
+                            <i class="fa-solid fa-child-reaching"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545]">Panduan Ikut Umur</h3>
+                        <p class="text-xs text-slate-600">Modul praktikal mendidik anak menabung dari usia 0 hingga 17 tahun.</p>
+                    </button>
+
+                    <button type="button" onclick="document.getElementById('kalkulator').scrollIntoView({behavior:'smooth'})" class="hc-card bg-white border border-slate-200 rounded-2xl p-5 text-left shadow-sm hover:shadow-md hover:border-[#0099DA] transition flex flex-col gap-2">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-extrabold text-sm">
+                            RM
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545]">Kalkulator Simpan SSPN</h3>
+                        <p class="text-xs text-slate-600">Uji simpanan bulanan dan lihat kesan dividen kompaun hingga umur 18 tahun.</p>
+                    </button>
+
+                    <button type="button" onclick="document.getElementById('semakan').scrollIntoView({behavior:'smooth'})" class="hc-card bg-white border border-slate-200 rounded-2xl p-5 text-left shadow-sm hover:shadow-md hover:border-[#0099DA] transition flex flex-col gap-2">
+                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-base">
+                            <i class="fa-solid fa-file-invoice"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545]">Semakan Penyata</h3>
+                        <p class="text-xs text-slate-600">Semak simulasi ringkasan baki akaun, dividen dan kelayakan pelepasan cukai.</p>
+                    </button>
+
+                    <button type="button" onclick="document.getElementById('pertanyaan').scrollIntoView({behavior:'smooth'})" class="hc-card bg-white border border-slate-200 rounded-2xl p-5 text-left shadow-sm hover:shadow-md hover:border-[#0099DA] transition flex flex-col gap-2">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-base">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545]">Ruang Pertanyaan</h3>
+                        <p class="text-xs text-slate-600">Hantar soalan terus atau semak jawapan rasmi berkaitan Simpan SSPN & PTPTN.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Age-Based Financial Literacy & Early Saving Roadmap -->
+        <section id="modul-usia" class="py-12 lg:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider mb-2">
+                        Celik Kewangan & Penabungan Awal
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0B2545]">
+                        Panduan Mendidik Anak Menabung Mengikut Peringkat Umur
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+                        Kajian tingkah laku kewangan membuktikan tabiat wang anak mula terbentuk seawal usia 7 tahun. Pilih fasa umur anak untuk melihat strategi pembahagian wang saku dan peranan ibu bapa.
+                    </p>
+                </div>
+
+                <!-- 3-Column Visual Showcase Strip -->
+                <div class="grid md:grid-cols-3 gap-5 mb-7">
+                    <div class="hc-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <img src="https://placehold.co/800x450/CCFBF1/0F766E?text=Keluarga+Menabung+Seawal+Usia" alt="Keluarga menabung seawal usia" class="w-full h-44 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-sm text-[#0B2545]">Keluarga Menabung Seawal Usia</h3>
+                            <p class="text-xs text-slate-600 mt-1">Memupuk tabiat menyimpan bersama anak sejak kecil untuk masa depan pendidikan.</p>
+                        </div>
+                    </div>
+
+                    <div class="hc-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <img src="https://placehold.co/800x450/DBEAFE/003B70?text=Tabungan+Berperingkat+Simpan+SSPN" alt="Tabungan berperingkat Simpan SSPN" class="w-full h-44 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-sm text-[#0B2545]">Tabungan Berperingkat Simpan SSPN</h3>
+                            <p class="text-xs text-slate-600 mt-1">Simpanan konsisten sedikit demi sedikit hingga terkumpul banyak menjelang usia 18 tahun.</p>
+                        </div>
+                    </div>
+
+                    <div class="hc-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <img src="https://placehold.co/800x450/FEF3C7/0B2545?text=Kejayaan+Konvokesyen+IPT" alt="Kejayaan konvokesyen IPT" class="w-full h-44 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-sm text-[#0B2545]">Kejayaan Konvokesyen IPT</h3>
+                            <p class="text-xs text-slate-600 mt-1">Persediaan dana pengajian tinggi yang terjamin tanpa beban hutang berlebihan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Age Tabs -->
+                <div class="flex flex-wrap gap-2.5 mb-6" role="tablist">
+                    <button type="button" onclick="switchAgeStage('early')" id="tab-early" class="age-tab px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2 bg-[#003B70] text-white shadow-md">
+                        <i class="fa-solid fa-baby"></i>
+                        <span>0 – 6 Tahun (Prasekolah)</span>
+                    </button>
+                    <button type="button" onclick="switchAgeStage('primary')" id="tab-primary" class="age-tab px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2 bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">
+                        <i class="fa-solid fa-child-reaching"></i>
+                        <span>7 – 12 Tahun (Sekolah Rendah)</span>
+                    </button>
+                    <button type="button" onclick="switchAgeStage('secondary')" id="tab-secondary" class="age-tab px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2 bg-white text-slate-700 border border-slate-300 hover:bg-slate-100">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        <span>13 – 17 Tahun (Remaja / Menengah)</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Stage Container -->
+                <div id="age-stage-content" class="hc-card bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-slate-200">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Full Savings Calculator -->
+        <section id="kalkulator" class="py-12 lg:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-[#003B70] text-xs font-bold uppercase tracking-wider mb-2">
+                        Simulasi Tabungan Pendidikan
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0B2545]">
+                        Kalkulator Tabungan Pendidikan Simpan SSPN
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+                        Laraskan simpanan bulanan, tempoh menyimpan, dan kadar anggaran dividen tahunan untuk melihat kuasa simpanan konsisten sejak awal usia.
+                    </p>
+                </div>
+
+                <div class="hc-card bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-md grid lg:grid-cols-12 gap-8 items-center">
+                    <!-- Controls -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="monthlyRange" class="font-bold text-sm text-[#0B2545]">Simpanan Konsisten Bulanan (RM)</label>
+                                <span id="monthlyLabel" class="px-3 py-1 rounded-full bg-sky-100 text-[#003B70] font-bold text-xs">RM 200 / bulan</span>
+                            </div>
+                            <input type="range" id="monthlyRange" min="20" max="2000" step="10" value="200" class="w-full accent-[#003B70] cursor-pointer">
+                            <div class="flex flex-wrap gap-2 mt-2.5">
+                                <button type="button" onclick="setMonthlyPreset(30)" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 font-semibold text-slate-700 transition">RM30 (Intan)</button>
+                                <button type="button" onclick="setMonthlyPreset(50)" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 font-semibold text-slate-700 transition">RM50 (Delima)</button>
+                                <button type="button" onclick="setMonthlyPreset(150)" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 font-semibold text-slate-700 transition">RM150 (RM5/hari)</button>
+                                <button type="button" onclick="setMonthlyPreset(300)" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-sky-100 font-semibold text-slate-700 transition">RM300 (Zamrud)</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="yearsRange" class="font-bold text-sm text-[#0B2545]">Tempoh Simpanan (Tahun)</label>
+                                <span id="yearsLabel" class="px-3 py-1 rounded-full bg-sky-100 text-[#003B70] font-bold text-xs">10 Tahun</span>
+                            </div>
+                            <input type="range" id="yearsRange" min="1" max="20" step="1" value="10" class="w-full accent-[#003B70] cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="rateRange" class="font-bold text-sm text-[#0B2545]">Anggaran Kadar Dividen Tahunan (%)</label>
+                                <span id="rateLabel" class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">3.60%</span>
+                            </div>
+                            <input type="range" id="rateRange" min="3.0" max="5.0" step="0.05" value="3.60" class="w-full accent-emerald-600 cursor-pointer">
+                            <p class="text-[11px] text-slate-500 mt-1.5">
+                                *Nota: Dividen Simpan SSPN dikecualikan cukai pendapatan. Simulasi ini adalah anggaran bagi tujuan perancangan pendidikan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Output Summary -->
+                    <div class="lg:col-span-5 bg-slate-100 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between space-y-5">
+                        <div>
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-slate-600">Anggaran Jumlah Tabungan</div>
+                            <div id="totalOut" class="text-3xl font-extrabold text-[#0B2545] mt-1 mb-4">RM 28,916.00</div>
+
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                        <span>Jumlah Pokok Simpanan</span>
+                                        <span id="principalOut">RM 24,000.00</span>
+                                    </div>
+                                    <div class="h-2.5 bg-slate-300 rounded-full overflow-hidden">
+                                        <div id="principalBar" class="h-full bg-[#0B2545] transition-all duration-300" style="width: 83%;"></div>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                        <span>Anggaran Dividen Terkumpul</span>
+                                        <span id="dividendOut" class="text-emerald-700">+ RM 4,916.00</span>
+                                    </div>
+                                    <div class="h-2.5 bg-slate-300 rounded-full overflow-hidden">
+                                        <div id="dividendBar" class="h-full bg-[#F59E0B] transition-all duration-300" style="width: 17%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-700">
+                                <i class="fa-solid fa-receipt text-[#0099DA] mr-1"></i>
+                                Simpanan tahunan <strong id="yearlyTaxOut">RM 2,400/tahun</strong> layak untuk pelepasan taksiran cukai pendapatan individu sehingga <strong>RM8,000</strong>.
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="openModal('register')" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#003B70] to-[#0B2545] hover:opacity-95 text-white font-bold text-sm shadow transition">
+                            Gunakan Unjuran Ini Untuk Buka Akaun
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Scheme Flashcards (With Custom Background Image Overlays) -->
+        <section id="skim" class="py-12 lg:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-[#003B70] text-xs font-bold uppercase tracking-wider mb-2">
+                        Produk Rasmi PTPTN
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0B2545]">
+                        Pilihan Pelan Tabungan Pendidikan Simpan SSPN
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+                        Pilih pelan simpanan rasmi PTPTN yang paling sesuai dengan matlamat tabungan awal anak, pelajar, atau perancangan perlindungan keluarga.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Card 1: Tabungan Berperingkat (Simpan SSPN Prime) -->
+                    <article class="scheme-card rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-xl flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-800 mb-3">
+                                Tabungan Berperingkat • Seawal Kelahiran
+                            </span>
+                            <h3 class="text-xl font-extrabold text-[#0B2545] mb-1.5">Simpan SSPN Prime (Asas)</h3>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                                Pelan simpanan fleksibel tanpa komitmen bulanan wajib. Sesuai untuk mula menabung duit raya, wang saku atau deposit awal bayi.
+                            </p>
+                            <div class="text-2xl font-extrabold text-[#003B70] my-3">
+                                Dari RM20 <span class="text-xs font-semibold text-slate-600">/ pembukaan akaun</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-800 mb-6">
+                                <li class="flex items-start gap-2 pb-2 border-b border-slate-300/60">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Tiada komitmen simpanan bulanan tetap</span>
+                                </li>
+                                <li class="flex items-start gap-2 pb-2 border-b border-slate-300/60">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Takaful percuma bagi simpanan RM1,000 & ke atas</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Layak Geran Sepadan sehingga RM10,000</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openModal('register')" class="w-full py-3 rounded-xl bg-white/95 hover:bg-slate-50 border border-slate-300 text-[#0B2545] font-bold text-sm shadow-xs transition">
+                            Pilih Simpan SSPN Prime
+                        </button>
+                    </article>
+
+                    <!-- Card 2: Kejayaan Konvokesyen (Simpan SSPN Plus - Intan/Delima) -->
+                    <article class="scheme-card rounded-3xl p-6 sm:p-7 border-2 border-[#F59E0B] shadow-md hover:shadow-xl flex flex-col justify-between relative">
+                        <div>
+                            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-900 mb-3">
+                                Kejayaan Konvokesyen • Simpanan + Takaful
+                            </span>
+                            <h3 class="text-xl font-extrabold text-[#0B2545] mb-1.5">Simpan SSPN Plus (Prima)</h3>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                                Gabungan simpanan bulanan konsisten bersama perlindungan takaful komprehensif dan manfaat khairat kematian.
+                            </p>
+                            <div class="text-2xl font-extrabold text-[#003B70] my-3">
+                                Dari RM30 <span class="text-xs font-semibold text-slate-600">/ bulan (Pakej Intan)</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-800 mb-6">
+                                <li class="flex items-start gap-2 pb-2 border-b border-slate-300/60">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>6 pilihan pakej (Intan, Delima, Topas, Zamrud, Nilam, Berlian)</span>
+                                </li>
+                                <li class="flex items-start gap-2 pb-2 border-b border-slate-300/60">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Perlindungan takaful kematian/ilat sehingga RM1.2 juta</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Tiada pemeriksaan kesihatan diperlukan</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openModal('register')" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#F59E0B] to-[#D97706] hover:brightness-105 text-[#0B2545] font-extrabold text-sm shadow transition">
+                            Pilih Simpan SSPN Plus
+                        </button>
+                    </article>
+
+                    <!-- Card 3: Keluarga Menabung (Perancangan Jangka Panjang) -->
+                    <article class="scheme-card rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-xl flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-teal-100 text-teal-900 mb-3">
+                                Keluarga Menabung • Tabungan Jangka Panjang
+                            </span>
+                            <h3 class="text-xl font-extrabold text-[#0B2545] mb-1.5">Pelan Tabungan Keluarga</h3>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                                Untuk ibu bapa yang merancang dana pendidikan berbilang anak secara teratur dengan potongan auto-debit bulanan.
+                            </p>
+                            <div class="text-2xl font-extrabold text-[#003B70] my-3">
+                                Dari RM250 <span class="text-xs font-semibold text-slate-600">/ bulan (Pakej Zamrud/Nilam)</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-800 mb-6">
+                                <li class="flex items-start gap-2 pb-2 border-b border-slate-300/60">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Pelepasan taksiran cukai sehingga RM8,000 setahun</span>
+                                </li>
+                                <li class="flex items-start gap-2 pb-2 border-b border-slate-300/60">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Khairat kematian pendeposit, pasangan & sehingga 3 anak</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-check text-teal-700 mt-1"></i>
+                                    <span>Pantau penyata semua anak melalui aplikasi myPTPTN</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openModal('register')" class="w-full py-3 rounded-xl bg-white/95 hover:bg-slate-50 border border-slate-300 text-[#0B2545] font-bold text-sm shadow-xs transition">
+                            Pilih Pelan Keluarga
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: 6 Official PTPTN Simpan SSPN Benefits -->
+        <section id="keistimewaan" class="py-12 lg:py-16 bg-white border-y border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-[#003B70] text-xs font-bold uppercase tracking-wider mb-2">
+                        Maklumat Sahih PTPTN
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0B2545]">
+                        6 Keistimewaan Utama Menabung Dalam Simpan SSPN
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2">
+                        Setiap ringgit yang ditabung dalam Simpan SSPN bukan sekadar simpanan biasa, malah dilindungi pelbagai keistimewaan eksklusif yang diiktiraf kerajaan.
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="hc-card p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="w-11 h-11 rounded-xl bg-blue-100 text-[#003B70] flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545] mb-1.5">1. Pelepasan Taksiran Cukai RM8,000</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Ibu bapa dan ibu bapa angkat layak mendapat pelepasan taksiran cukai pendapatan individu sehingga <strong>RM8,000 setahun</strong> ke atas simpanan bersih tahun semasa.
+                        </p>
+                    </div>
+
+                    <div class="hc-card p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="w-11 h-11 rounded-xl bg-sky-100 text-[#0099DA] flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-umbrella"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545] mb-1.5">2. Perlindungan Takaful Percuma</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Pendeposit Simpan SSPN Prime yang mempunyai baki simpanan <strong>RM1,000 dan ke atas</strong> layak menikmati perlindungan takaful percuma secara ringgit ke ringgit.
+                        </p>
+                    </div>
+
+                    <div class="hc-card p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545] mb-1.5">3. Geran Sepadan Sehingga RM10,000</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Insentif kewangan percuma sehingga <strong>RM10,000</strong> bagi keluarga berpendapatan isi rumah tidak melebihi RM4,000 sebulan apabila anak diterima masuk ke IPT.
+                        </p>
+                    </div>
+
+                    <div class="hc-card p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545] mb-1.5">4. Dividen Kompetitif & Dikecualikan Cukai</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Agihan dividen tahunan yang kompetitif dan <strong>dikecualikan sepenuhnya daripada cukai pendapatan</strong>, menggandakan tabungan anak secara kompaun.
+                        </p>
+                    </div>
+
+                    <div class="hc-card p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545] mb-1.5">5. Dijamin Kerajaan & Patuh Syariah</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            100% simpanan dijamin oleh Kerajaan Malaysia dan diuruskan berlandaskan prinsip Syariah melalui kontrak <strong>Wakalah Bil Istithmar</strong>.
+                        </p>
+                    </div>
+
+                    <div class="hc-card p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-university"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-[#0B2545] mb-1.5">6. Syarat Wajib Permohonan Pinjaman PTPTN</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Mempunyai akaun Simpan SSPN merupakan syarat wajib sekiranya pelajar ingin memohon pinjaman pendidikan PTPTN pada masa hadapan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Statement Summary Checker -->
+        <section id="semakan" class="py-12 lg:py-16">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="hc-card bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-md">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold">
+                            Semakan Penyata Simulasi & Akses myPTPTN
+                        </span>
+                        <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#003B70] hover:text-[#0099DA] underline">
+                            Semak Penyata Sebenar di Portal PTPTN →
+                        </a>
+                    </div>
+
+                    <h2 class="font-serif text-2xl font-bold text-[#0B2545] mb-1.5">
+                        Semak Ringkasan Penyata Akaun Simpan SSPN
+                    </h2>
+                    <p class="text-slate-600 text-sm">
+                        Masukkan nombor kad pengenalan 12 digit (contoh: <code class="px-1.5 py-0.5 bg-slate-100 rounded font-mono text-[#003B70]">051113015522</code>) untuk melihat contoh paparan ringkasan penyata tabungan dan pelepasan cukai.
+                    </p>
+
+                    <form id="statementForm" class="flex flex-col sm:flex-row gap-3 mt-5">
+                        <input type="text" id="icInput" maxlength="14" placeholder="Contoh: 051113015522" required class="flex-1 px-4 py-3 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:border-[#0099DA]">
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#003B70] to-[#0B2545] hover:opacity-95 text-white font-bold text-sm shadow transition">
+                            Semak Penyata
+                        </button>
+                    </form>
+
+                    <!-- Statement Output Box -->
+                    <div id="statementResult" aria-live="polite" class="hidden mt-6 p-5 rounded-2xl bg-slate-100 border-l-4 border-[#003B70]">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200">
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Paparan Simulasi Akaun Pendeposit</span>
+                                <h3 id="stmtName" class="font-bold text-base text-[#0B2545]">No. Kad Pengenalan: 051113-01-5522</h3>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+                                <i class="fa-solid fa-circle-check mr-1"></i> Akaun Aktif (Patuh Syariah)
+                            </span>
+                        </div>
+
+                        <div class="grid sm:grid-cols-3 gap-3 mt-4">
+                            <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                <small class="block text-xs text-slate-500">Baki Tabungan Terkumpul</small>
+                                <strong id="stmtBalance" class="text-lg font-extrabold text-[#0B2545]">RM 8,450.00</strong>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                <small class="block text-xs text-slate-500">Dividen Dikreditkan (Tahun Semasa)</small>
+                                <strong id="stmtDividend" class="text-lg font-extrabold text-emerald-700">+ RM 304.20</strong>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                <small class="block text-xs text-slate-500">Status Takaful Percuma</small>
+                                <strong id="stmtTakaful" class="text-sm font-extrabold text-[#003B70]">Layak (Baki ≥ RM1,000)</strong>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
+                            <span>*Ini adalah paparan ilustrasi. Untuk penyata rasmi LHDNM, sila log masuk ke portal PTPTN atau aplikasi myPTPTN.</span>
+                            <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="font-bold text-[#003B70] hover:underline">
+                                Log Masuk Portal Rasmi PTPTN →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Ruang Pertanyaan & Soalan Lazim (FAQ) -->
+        <section id="pertanyaan" class="py-12 lg:py-16 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider mb-2">
+                        Khidmat Pelanggan & Bantuan
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0B2545]">
+                        Ruang Pertanyaan & Soalan Lazim (FAQ)
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2">
+                        Ada kemusykilan mengenai pembukaan akaun Simpan SSPN, pelepasan cukai RM8,000, atau Geran Sepadan RM10,000? Hantar pertanyaan anda atau rujuk jawapan pantas di bawah.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Left: Interactive Inquiry Form -->
+                    <div class="lg:col-span-6 hc-card bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                        <h3 class="font-bold text-lg text-[#0B2545] mb-1">Hantar Pertanyaan Anda</h3>
+                        <p class="text-xs text-slate-600 mb-5">Lengkapkan borang di bawah untuk menjana nombor rujukan pertanyaan atau terus berhubung dengan Careline PTPTN.</p>
+
+                        <form id="inquiryForm" class="space-y-4">
+                            <div>
+                                <label for="inqName" class="block text-xs font-bold text-slate-700 mb-1">Nama Penuh</label>
+                                <input type="text" id="inqName" required placeholder="Contoh: Ahmad bin Abdullah" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:border-[#0099DA]">
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label for="inqEmail" class="block text-xs font-bold text-slate-700 mb-1">Alamat E-mel</label>
+                                    <input type="email" id="inqEmail" required placeholder="nama@emel.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:border-[#0099DA]">
+                                </div>
+                                <div>
+                                    <label for="inqCategory" class="block text-xs font-bold text-slate-700 mb-1">Kategori Pertanyaan</label>
+                                    <select id="inqCategory" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold focus:outline-none focus:border-[#0099DA]">
+                                        <option value="Pendaftaran Simpan SSPN Prime / Plus">Pendaftaran Simpan SSPN Prime / Plus</option>
+                                        <option value="Pelepasan Taksiran Cukai RM8,000">Pelepasan Taksiran Cukai RM8,000</option>
+                                        <option value="Geran Sepadan RM10,000">Geran Sepadan RM10,000</option>
+                                        <option value="Perlindungan Takaful & Dividen">Perlindungan Takaful & Dividen</option>
+                                        <option value="Celik Kewangan & Penabungan Anak">Celik Kewangan & Penabungan Anak</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="inqMessage" class="block text-xs font-bold text-slate-700 mb-1">Butiran Pertanyaan</label>
+                                <textarea id="inqMessage" rows="3" required placeholder="Nyatakan soalan anda di sini..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:border-[#0099DA]"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#003B70] to-[#0B2545] hover:opacity-95 text-white font-bold text-sm shadow transition">
+                                <i class="fa-solid fa-paper-plane mr-1.5 text-[#FDB913]"></i> Hantar Pertanyaan
+                            </button>
+                        </form>
+
+                        <!-- Inquiry Confirmation Feedback -->
+                        <div id="inquiryFeedback" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950 space-y-2">
+                            <div class="font-bold text-sm text-emerald-800 flex items-center gap-1.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600"></i> Pertanyaan Direkodkan!
+                            </div>
+                            <p id="inquiryRefText"></p>
+                            <div class="pt-1 flex flex-wrap gap-2">
+                                <a id="mailtoPtptnLink" href="mailto:careline@ptptn.gov.my" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#003B70] text-white font-bold">
+                                    <i class="fa-solid fa-envelope"></i> Hantar Terus Ke E-mel Rasmi PTPTN
+                                </a>
+                                <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-[#0B2545] font-bold">
+                                    Portal Rasmi PTPTN →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Official PTPTN FAQs Accordion -->
+                    <div class="lg:col-span-6 space-y-3">
+                        <h3 class="font-bold text-lg text-[#0B2545] mb-3">Soalan Lazim Simpan SSPN & Penabungan Awal</h3>
+
+                        <details class="hc-card group bg-slate-50 border border-slate-200 rounded-2xl p-4" open>
+                            <summary class="font-bold text-sm text-[#0B2545] cursor-pointer list-none flex items-center justify-between gap-2">
+                                <span>1. Seawal umur berapakah akaun Simpan SSPN boleh dibuka untuk anak?</span>
+                                <i class="fa-solid fa-chevron-down text-xs text-slate-500 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200 leading-relaxed">
+                                Ibu bapa atau penjaga sah warganegara Malaysia boleh membuka akaun <strong>Simpan SSPN Prime</strong> atau <strong>Simpan SSPN Plus</strong> untuk anak seawal umur <strong>1 hari (sebaik sahaja mendapat MyKid)</strong> sehingga berumur 29 tahun.
+                            </p>
+                        </details>
+
+                        <details class="hc-card group bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                            <summary class="font-bold text-sm text-[#0B2545] cursor-pointer list-none flex items-center justify-between gap-2">
+                                <span>2. Apakah perbezaan utama antara Simpan SSPN Prime dan Simpan SSPN Plus?</span>
+                                <i class="fa-solid fa-chevron-down text-xs text-slate-500 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200 leading-relaxed">
+                                <strong>Simpan SSPN Prime</strong> adalah simpanan fleksibel serendah RM20 tanpa komitmen bulanan wajib (takaful percuma jika baki ≥ RM1,000). Manakala <strong>Simpan SSPN Plus</strong> mempunyai komitmen bulanan tetap serendah RM30/bulan (Pakej Intan) yang merangkumi simpanan pendidikan serta perlindungan takaful komprehensif dan khairat kematian.
+                            </p>
+                        </details>
+
+                        <details class="hc-card group bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                            <summary class="font-bold text-sm text-[#0B2545] cursor-pointer list-none flex items-center justify-between gap-2">
+                                <span>3. Bagaimana cara menuntut pelepasan taksiran cukai sehingga RM8,000?</span>
+                                <i class="fa-solid fa-chevron-down text-xs text-slate-500 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200 leading-relaxed">
+                                Pelepasan cukai dikira berdasarkan <strong>simpanan bersih tahun semasa</strong> (jumlah deposit tolak pengeluaran dalam tahun taksiran tersebut) bagi akaun anak di bawah nama ibu/bapa sebagai pendeposit. Penyata cukai tahunan boleh dimuat turun terus melalui aplikasi <strong>myPTPTN</strong> atau portal rasmi PTPTN.
+                            </p>
+                        </details>
+
+                        <details class="hc-card group bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                            <summary class="font-bold text-sm text-[#0B2545] cursor-pointer list-none flex items-center justify-between gap-2">
+                                <span>4. Siapakah yang layak memohon Geran Sepadan sehingga RM10,000?</span>
+                                <i class="fa-solid fa-chevron-down text-xs text-slate-500 group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200 leading-relaxed">
+                                Keluarga pendeposit Simpan SSPN yang mempunyai pendapatan isi rumah (gaji pokok ibu dan bapa) tidak melebihi <strong>RM4,000 sebulan</strong> layak memohon Geran Sepadan secara percuma (padanan ringgit ke ringgit sehingga RM10,000 satu keluarga) apabila anak mendaftar masuk ke IPT yang diiktiraf.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- [LOGO 3] Official PTPTN Footer -->
+    <footer class="bg-[#0B2545] text-slate-300 pt-12 pb-8 border-t border-white/10 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-white/15">
+                <div>
+                    <div class="inline-flex flex-wrap items-center gap-3 bg-white px-3.5 py-2.5 rounded-2xl shadow-md mb-4">
+                        <img src="National_Higher_Education_Fund_Corporation_logo.svg" alt="Logo Rasmi PTPTN" onerror="this.onerror=null;this.src='https://placehold.co/220x80/003B70/FDB913?text=PTPTN+Tabung+Pendidikan';" class="h-10 w-auto object-contain">
+                        <div class="border-l border-slate-200 pl-2.5">
+                            <span class="inline-block px-2 py-0.5 rounded bg-[#0099DA] text-white font-bold text-[10px]">Simpan SSPN</span>
+                            <p class="text-[9px] text-[#003B70] font-bold uppercase tracking-wider mt-0.5">Peluang Kejayaan Anda</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN) memperkasakan budaya menabung dan literasi kewangan keluarga Malaysia demi menjamin akses pendidikan tinggi tanpa beban hutang.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white uppercase tracking-wider mb-3">Pautan Pantas & Rasmi</h4>
+                    <ul class="space-y-2 text-slate-300">
+                        <li><a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-200 font-bold underline"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Website Rasmi PTPTN (www.ptptn.gov.my)</a></li>
+                        <li><a href="#modul-usia" class="hover:text-[#FDB913] transition">Panduan Celik Kewangan Ikut Umur</a></li>
+                        <li><a href="#kalkulator" class="hover:text-[#FDB913] transition">Kalkulator Tabungan Pendidikan</a></li>
+                        <li><a href="#skim" class="hover:text-[#FDB913] transition">Pilihan Pelan Simpan SSPN</a></li>
+                        <li><a href="#pertanyaan" class="hover:text-[#FDB913] transition">Ruang Pertanyaan & Soalan Lazim</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white uppercase tracking-wider mb-3">Hubungi Ibu Pejabat PTPTN</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><i class="fa-solid fa-location-dot text-[#FDB913] mr-1.5"></i> Menara PTPTN, Blok D, Megan Avenue II, No. 12, Jalan Yap Kwan Seng, 50450 Kuala Lumpur.</li>
+                        <li><i class="fa-solid fa-phone text-[#FDB913] mr-1.5"></i> Careline PTPTN: 03-2193 3000</li>
+                        <li><i class="fa-solid fa-envelope text-[#FDB913] mr-1.5"></i> E-mel: careline@ptptn.gov.my</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-slate-400 text-[11px]">
+                <p>Portal kesedaran celik kewangan & penabungan awal Simpan SSPN. Sila rujuk portal rasmi PTPTN untuk maklumat kempen terkini.</p>
+                <p>© 2026 Inisiatif Celik Kewangan & Tabungan Pendidikan PTPTN.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- [LOGO 4] Modal for Account Registration / Login -->
+    <div id="accountModal" class="fixed inset-0 bg-[#0B2545]/70 backdrop-blur-xs hidden items-center justify-center p-4 z-50" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="bg-white text-slate-900 w-full max-w-md rounded-3xl p-6 sm:p-7 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                <div class="flex items-center gap-2.5">
+                    <img src="National_Higher_Education_Fund_Corporation_logo.svg" alt="Logo PTPTN" onerror="this.onerror=null;this.src='https://placehold.co/220x80/003B70/FDB913?text=PTPTN+Tabung+Pendidikan';" class="h-7 w-auto object-contain">
+                    <h3 id="modalTitle" class="font-bold text-lg text-[#0B2545]">Buka Akaun Simpan SSPN</h3>
+                </div>
+                <button type="button" onclick="closeModal()" aria-label="Tutup tetingkap" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold">
+                    ×
+                </button>
+            </div>
+
+            <div id="modalRegisterView" class="space-y-4">
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    Mulakan tabungan pendidikan anak anda hari ini serendah <strong>RM20</strong> melalui aplikasi rasmi <strong>myPTPTN</strong> atau portal rasmi PTPTN.
+                </p>
+                <form id="modalQuickRegForm" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Pendeposit (Ibu / Bapa)</label>
+                        <input type="text" required placeholder="Nama seperti dalam MyKad" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Pilihan Produk Simpan SSPN</label>
+                        <select class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold">
+                            <option>Simpan SSPN Prime (Deposit Min. RM20)</option>
+                            <option>Simpan SSPN Plus - Pakej Intan (RM30/bulan)</option>
+                            <option>Simpan SSPN Plus - Pakej Delima (RM50/bulan)</option>
+                            <option>Simpan SSPN Plus - Pakej Zamrud (RM300/bulan)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#003B70] to-[#0B2545] text-white font-bold text-sm shadow">
+                        Teruskan Ke Portal Rasmi PTPTN
+                    </button>
+                </form>
+                <div id="modalRegSuccess" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 space-y-2">
+                    <p class="font-bold">Prapendaftaran direkodkan! Sila lengkapkan pengesahan identiti (e-KYC) di portal rasmi PTPTN:</p>
+                    <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#003B70] text-white font-bold">
+                        Buka Website Rasmi PTPTN →
+                    </a>
+                </div>
+            </div>
+
+            <div id="modalLoginView" class="hidden space-y-4">
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    Untuk keselamatan data peribadi dan transaksi kewangan, log masuk akaun Simpan SSPN dilakukan terus melalui sistem rasmi PTPTN / aplikasi <strong>myPTPTN</strong>.
+                </p>
+                <a href="https://www.ptptn.gov.my/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-gradient-to-r from-[#F59E0B] to-[#D97706] text-[#0B2545] font-extrabold text-sm shadow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Log Masuk Di Website Rasmi PTPTN
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 1. Accessibility Controls (Font Size & High Contrast)
+        let currentFontScale = 1;
+        document.getElementById('fontInc').addEventListener('click', () => {
+            currentFontScale = Math.min(1.2, +(currentFontScale + 0.05).toFixed(2));
+            document.documentElement.style.setProperty('--font-scale', currentFontScale);
+        });
+        document.getElementById('fontDec').addEventListener('click', () => {
+            currentFontScale = Math.max(0.9, +(currentFontScale - 0.05).toFixed(2));
+            document.documentElement.style.setProperty('--font-scale', currentFontScale);
+        });
+        const contrastBtn = document.getElementById('contrastToggle');
+        contrastBtn.addEventListener('click', () => {
+            const isPressed = contrastBtn.getAttribute('aria-pressed') === 'true';
+            contrastBtn.setAttribute('aria-pressed', String(!isPressed));
+            document.body.classList.toggle('high-contrast');
+        });
+
+        // 2. Mobile Navigation Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', String(!expanded));
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // 3. Hero Quick Goal Calculator
+        const quickStage = document.getElementById('quickStage');
+        const quickTarget = document.getElementById('quickTarget');
+        const quickMonthlyOut = document.getElementById('quickMonthlyOut');
+
+        function updateQuickGoal() {
+            const years = parseInt(quickStage.value, 10) || 10;
+            const target = Math.max(1000, parseFloat(quickTarget.value) || 35000);
+            const annualRate = 0.036;
+            const monthlyRate = annualRate / 12;
+            const months = years * 12;
+
+            const factor = (Math.pow(1 + monthlyRate, months) - 1) / monthlyRate;
+            const requiredMonthly = Math.ceil(target / factor);
+            quickMonthlyOut.textContent = `RM ${requiredMonthly.toLocaleString('en-MY')}`;
+            return { years, requiredMonthly };
+        }
+
+        quickStage.addEventListener('change', updateQuickGoal);
+        quickTarget.addEventListener('input', updateQuickGoal);
+        updateQuickGoal();
+
+        document.getElementById('applyToFullCalc').addEventListener('click', () => {
+            const { years, requiredMonthly } = updateQuickGoal();
+            const clampedMonthly = Math.min(2000, Math.max(20, Math.round(requiredMonthly / 10) * 10));
+            document.getElementById('yearsRange').value = Math.min(20, years);
+            document.getElementById('monthlyRange').value = clampedMonthly;
+            calculateFullSavings();
+            document.getElementById('kalkulator').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // 4. Full Savings Calculator
+        const monthlyRange = document.getElementById('monthlyRange');
+        const yearsRange = document.getElementById('yearsRange');
+        const rateRange = document.getElementById('rateRange');
+
+        function formatRM(val) {
+            return 'RM ' + val.toLocaleString('en-MY', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+
+        function setMonthlyPreset(amount) {
+            monthlyRange.value = amount;
+            calculateFullSavings();
+        }
+
+        function calculateFullSavings() {
+            const monthly = parseFloat(monthlyRange.value);
+            const years = parseInt(yearsRange.value, 10);
+            const annualRate = parseFloat(rateRange.value) / 100;
+            const monthlyRate = annualRate / 12;
+            const months = years * 12;
+
+            document.getElementById('monthlyLabel').textContent = `RM ${monthly.toLocaleString('en-MY')} / bulan`;
+            document.getElementById('yearsLabel').textContent = `${years} Tahun`;
+            document.getElementById('rateLabel').textContent = `${(annualRate * 100).toFixed(2)}%`;
+
+            let total = 0;
+            for (let m = 1; m <= months; m++) {
+                total = (total + monthly) * (1 + monthlyRate);
+            }
+            const principal = monthly * months;
+            const dividend = Math.max(0, total - principal);
+
+            const principalPct = Math.round((principal / total) * 100);
+            const dividendPct = 100 - principalPct;
+
+            document.getElementById('totalOut').textContent = formatRM(total);
+            document.getElementById('principalOut').textContent = formatRM(principal);
+            document.getElementById('dividendOut').textContent = `+ ${formatRM(dividend)}`;
+            document.getElementById('principalBar').style.width = `${principalPct}%`;
+            document.getElementById('dividendBar').style.width = `${dividendPct}%`;
+            document.getElementById('yearlyTaxOut').textContent = `RM ${(monthly * 12).toLocaleString('en-MY')}/tahun`;
+        }
+
+        [monthlyRange, yearsRange, rateRange].forEach(el => el.addEventListener('input', calculateFullSavings));
+        calculateFullSavings();
+
+        // 5. Age-Stage Financial Literacy Content Switcher
+        const ageStagesData = {
+            early: {
+                badge: "Fasa 1: Prasekolah (0 – 6 Tahun)",
+                title: "Mengenal Nilai Duit & Membina Tabung Pertama",
+                formula: "Formula Utama: Simpan Duit Raya & Hadiah Hari Lahir Terus Ke Simpan SSPN",
+                tips: [
+                    { icon: "fa-jar", head: "Tabung Lutsinar Visual", text: "Gunakan balang lutsinar supaya anak dapat melihat duit syiling dan wang kertas bertambah setiap minggu." },
+                    { icon: "fa-baby", head: "Buka Akaun Seawal Kelahiran", text: "Buka akaun Simpan SSPN Prime sebaik bayi memperoleh MyKid (serendah RM20) dan masukkan duit pemberian keluarga." },
+                    { icon: "fa-coins", head: "Kenalkan Nilai Wang Sebenar", text: "Latih anak mengenal perbezaan nilai wang RM1, RM5 dan RM10 melalui aktiviti jual-beli ringkas di rumah." }
+                ],
+                note: "Info PTPTN: Simpanan bersih ibu bapa untuk anak layak mendapat pelepasan taksiran cukai pendapatan individu sehingga RM8,000 setahun."
+            },
+            primary: {
+                badge: "Fasa 2: Sekolah Rendah (7 – 12 Tahun)",
+                title: "Formula 70-20-10 & Membezakan Keperluan vs Kehendak",
+                formula: "Formula Duit Saku: 70% Belanja Harian • 20% Tabung Simpan SSPN • 10% Sedekah",
+                tips: [
+                    { icon: "fa-piggy-bank", head: "Asingkan Baki Wang Saku Harian", text: "Simpan baki duit belanja sekolah setiap hari dalam tabung khas sebelum dipindahkan ke akaun Simpan SSPN hujung bulan." },
+                    { icon: "fa-cart-shopping", head: "Latihan Keperluan vs Kehendak", text: "Beri bajet kecil semasa membeli alat tulis supaya anak belajar memilih barang keperluan berbanding kehendak." },
+                    { icon: "fa-chart-simple", head: "Semak Penyata Dividen Bersama", text: "Tunjukkan peningkatan baki Simpan SSPN dalam aplikasi myPTPTN setiap tahun supaya anak bersemangat menabung." }
+                ],
+                note: "Info PTPTN: Apabila baki simpanan Simpan SSPN Prime mencapai RM1,000 ke atas, pendeposit layak menerima perlindungan takaful percuma."
+            },
+            secondary: {
+                badge: "Fasa 3: Remaja & Sekolah Menengah (13 – 17 Tahun)",
+                title: "Perancangan Dana Masuk IPT & Disiplin Kewangan Digital",
+                formula: "Formula Remaja: 50% Keperluan • 30% Simpanan Pendidikan • 20% Kehendak",
+                tips: [
+                    { icon: "fa-graduation-cap", head: "Tetapkan Sasaran Tabungan Universiti", text: "Kira bersama kos pendaftaran IPT, komputer riba dan yuran semester supaya remaja faham matlamat tabungan mereka." },
+                    { icon: "fa-shield-halved", head: "Elak Belian Impulsif & Skim Cepat Kaya", text: "Didik remaja mengurus wang digital secara berhemah dan mengutamakan instrumen simpanan dijamin kerajaan." },
+                    { icon: "fa-percent", head: "Fahami Kuasa Dividen Kompaun", text: "Gunakan kalkulator Simpan SSPN untuk melihat bagaimana tabungan awal meringankan keperluan pinjaman pendidikan." }
+                ],
+                note: "Info PTPTN: Keluarga berpendapatan isi rumah tidak melebihi RM4,000 sebulan layak memohon Geran Sepadan sehingga RM10,000 apabila anak masuk ke IPT."
+            }
+        };
+
+        function switchAgeStage(key) {
+            document.querySelectorAll('.age-tab').forEach(btn => {
+                btn.classList.remove('bg-[#003B70]', 'text-white', 'shadow-md');
+                btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+            });
+            const active = document.getElementById(`tab-${key}`);
+            active.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+            active.classList.add('bg-[#003B70]', 'text-white', 'shadow-md');
+
+            const d = ageStagesData[key];
+            document.getElementById('age-stage-content').innerHTML = `
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 mb-6 border-b border-slate-200">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-[#003B70] text-xs font-bold mb-1.5">${d.badge}</span>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-[#0B2545]">${d.title}</h3>
+                    </div>
+                    <div class="bg-amber-50 border border-amber-200 px-4 py-2.5 rounded-xl text-xs font-bold text-amber-900">
+                        <i class="fa-solid fa-lightbulb text-amber-500 mr-1.5"></i>${d.formula}
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-5 mb-5">
+                    ${d.tips.map(t => `
+                        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200">
+                            <div class="w-10 h-10 rounded-xl bg-[#003B70] text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid ${t.icon}"></i>
+                            </div>
+                            <h4 class="font-bold text-sm text-[#0B2545] mb-1.5">${t.head}</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">${t.text}</p>
+                        </div>
+                    `).join('')}
+                </div>
+                <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5 text-xs font-semibold text-[#0B2545] flex items-start gap-2.5">
+                    <i class="fa-solid fa-circle-info text-[#0099DA] mt-0.5"></i>
+                    <span>${d.note}</span>
+                </div>
+            `;
+        }
+        switchAgeStage('early');
+
+        // 6. Statement Checker Simulation
+        document.getElementById('statementForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const rawIc = document.getElementById('icInput').value.replace(/\D/g, '');
+            const resultBox = document.getElementById('statementResult');
+
+            if (rawIc.length < 12) {
+                document.getElementById('icInput').focus();
+                return;
+            }
+
+            const formattedIc = `${rawIc.slice(0, 6)}-${rawIc.slice(6, 8)}-${rawIc.slice(8, 12)}`;
+            // Deterministic sample figures based on last 4 digits
+            const seed = parseInt(rawIc.slice(-4), 10) || 5522;
+            const balance = 3500 + (seed % 9500);
+            const dividend = balance * 0.036;
+
+            document.getElementById('stmtName').textContent = `No. Kad Pengenalan: ${formattedIc}`;
+            document.getElementById('stmtBalance').textContent = formatRM(balance);
+            document.getElementById('stmtDividend').textContent = `+ ${formatRM(dividend)}`;
+            document.getElementById('stmtTakaful').textContent = balance >= 1000 ? 'Layak (Baki ≥ RM1,000)' : 'Perlu Baki ≥ RM1,000';
+
+            resultBox.classList.remove('hidden');
+        });
+
+        // 7. Inquiry Form Handler
+        document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('inqName').value.trim();
+            const email = document.getElementById('inqEmail').value.trim();
+            const cat = document.getElementById('inqCategory').value;
+            const msg = document.getElementById('inqMessage').value.trim();
+
+            const refNo = 'PTPTN-2026-' + Math.floor(1000 + Math.random() * 9000);
+            document.getElementById('inquiryRefText').innerHTML = `Terima kasih <strong>${name}</strong>. No. Rujukan anda ialah <strong>${refNo}</strong> bagi kategori <em>${cat}</em>.`;
+
+            const subject = encodeURIComponent(`[${refNo}] Pertanyaan: ${cat}`);
+            const body = encodeURIComponent(`Nama: ${name}\nE-mel: ${email}\nKategori: ${cat}\n\nPertanyaan:\n${msg}`);
+            document.getElementById('mailtoPtptnLink').href = `mailto:careline@ptptn.gov.my?subject=${subject}&body=${body}`;
+
+            document.getElementById('inquiryFeedback').classList.remove('hidden');
+        });
+
+        // 8. Account Modal Controls
+        const accountModal = document.getElementById('accountModal');
+        function openModal(mode) {
+            accountModal.classList.remove('hidden');
+            accountModal.classList.add('flex');
+            document.getElementById('modalRegSuccess').classList.add('hidden');
+            if (mode === 'login') {
+                document.getElementById('modalTitle').textContent = 'Log Masuk Akaun PTPTN';
+                document.getElementById('modalRegisterView').classList.add('hidden');
+                document.getElementById('modalLoginView').classList.remove('hidden');
+            } else {
+                document.getElementById('modalTitle').textContent = 'Buka Akaun Simpan SSPN';
+                document.getElementById('modalLoginView').classList.add('hidden');
+                document.getElementById('modalRegisterView').classList.remove('hidden');
+            }
+        }
+        function closeModal() {
+            accountModal.classList.add('hidden');
+            accountModal.classList.remove('flex');
+        }
+        accountModal.addEventListener('click', (e) => {
+            if (e.target === accountModal) closeModal();
+        });
+        document.getElementById('modalQuickRegForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('modalRegSuccess').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
